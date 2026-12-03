@@ -98,7 +98,7 @@ Category      : Transition metal
 
 ## 👨‍💻 Authors
 
-**Manvesh Kumar & Shourya**
+**Manvesh Kumar & Shourya Asthana**
 
 BCA – First Year
 
